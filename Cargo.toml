@@ -1,0 +1,14 @@
+[package]
+name = "eagle2kicad"
+version = "0.1.0"
+edition = "2021"
+description = "Convert Autodesk/CadSoft EAGLE (.lbr) parts libraries into KiCad libraries"
+license = "MIT"
+
+[dependencies]
+roxmltree = "0.20"
+flate2 = "1.0"
+clap = { version = "4", features = ["derive"] }
+
+[profile.release]
+opt-level = 3
